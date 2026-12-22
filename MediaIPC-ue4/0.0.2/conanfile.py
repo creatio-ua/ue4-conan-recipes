@@ -9,7 +9,7 @@ class MediaIPCUe4Conan(ConanFile):
     settings = "os", "compiler", "build_type", "arch"
     default_options = "boost:header_only=True"
     generators = "cmake", "cmake_find_package"
-    requires = (
+    build_requires = (
         "cmake/3.30.1"
     )
     requires = (

@@ -12,7 +12,7 @@ class PlayfabGSDKUe4Conan(ConanFile):
     default_options = {"shared": False}
     exports_sources = ("CMakeLists.txt")
     generators = "cmake", "cmake_find_package"
-    requires = (
+    build_requires = (
         "cmake/3.30.1"
     )
     requires = (

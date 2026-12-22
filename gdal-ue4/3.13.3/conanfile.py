@@ -11,7 +11,7 @@ class GdalUe4Conan(ConanFile):
     settings = "os", "compiler", "build_type", "arch"
     generators = "cmake", "cmake_find_package"
     short_paths = True
-    requires = (
+    build_requires = (
         "cmake/3.30.1"
     )
     requires = (

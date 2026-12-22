@@ -11,7 +11,7 @@ class libSqlite3Ue4Conan(ConanFile):
     description = "libSqlite3 custom build for Unreal Engine"
     settings = "os", "compiler", "build_type", "arch"
     generators = "cmake", "cmake_find_package"
-    requires = (
+    build_requires = (
         "cmake/3.30.1"
     )
 

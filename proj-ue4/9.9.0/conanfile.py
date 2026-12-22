@@ -10,7 +10,7 @@ class ProjUe4Conan(ConanFile):
     description = "PROJ custom build for Unreal Engine"
     settings = "os", "compiler", "build_type", "arch"
     generators = "cmake", "cmake_find_package"
-    requires = (
+    build_requires = (
         "cmake/3.30.1"
     )
     requires = (

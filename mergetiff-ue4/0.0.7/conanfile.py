@@ -7,7 +7,7 @@ class MergetiffUe4Conan(ConanFile):
     url = "https://github.com/adamrehn/ue4-conan-recipes/mergetiff-ue4"
     description = "mergetiff header-only package for Unreal Engine 4"
     generators = "cmake", "cmake_find_package"
-    requires = (
+    build_requires = (
         "cmake/3.30.1"
     )
     
