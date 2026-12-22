@@ -12,7 +12,9 @@ class GdalUe4Conan(ConanFile):
     generators = "cmake", "cmake_find_package"
     short_paths = True
     requires = (
-        "cmake/3.24.2",
+        "cmake/3.30.1"
+    )
+    requires = (
         "libcxx/ue4@adamrehn/profile",
         "ue4util/ue4@adamrehn/profile"
     )

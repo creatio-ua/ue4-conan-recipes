@@ -9,7 +9,9 @@ class CaresUe4Conan(ConanFile):
     settings = "os", "compiler", "build_type", "arch"
     generators = "cmake", "cmake_find_package"
     requires = (
-        "cmake/3.24.2",
+        "cmake/3.30.1"
+    )
+    requires = (
         "libcxx/ue4@adamrehn/profile")
     
     def cmake_flags(self):

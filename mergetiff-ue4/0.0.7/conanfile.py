@@ -8,8 +8,8 @@ class MergetiffUe4Conan(ConanFile):
     description = "mergetiff header-only package for Unreal Engine 4"
     generators = "cmake", "cmake_find_package"
     requires = (
-        "cmake/3.24.2"
-        )
+        "cmake/3.30.1"
+    )
     
     def source(self):
         self.run("git clone --progress --depth=1 https://github.com/creatio-ua/mergetiff-cxx.git -b v{}".format(self.version))

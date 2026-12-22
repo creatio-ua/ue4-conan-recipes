@@ -10,7 +10,9 @@ class MediaIPCUe4Conan(ConanFile):
     default_options = "boost:header_only=True"
     generators = "cmake", "cmake_find_package"
     requires = (
-        "cmake/3.24.2",
+        "cmake/3.30.1"
+    )
+    requires = (
         "libcxx/ue4@adamrehn/profile",
         "boost/1.69.0"
     )
